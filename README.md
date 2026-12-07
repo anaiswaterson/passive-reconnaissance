@@ -9,7 +9,7 @@ A single-file Python tool for **passive reconnaissance**. Give it a domain and i
 
 - **WHOIS lookup**: registrar, creation/expiry dates, name servers, contact info
 - **DNS records** (dig / nslookup style): you choose which record types to query (`A`, `AAAA`, `MX`, `NS`, `TXT`, `CNAME`, `SOA`)
-- **Subdomain discovery** using Certificate Transparency logs ([crt.sh](https://crt.sh))
+- **Subdomain discovery** using Certificate Transparency logs crt.sh
 - **Important subdomain detection** driven by your own wordlist (e.g. `admin`, `vpn`, `staging`, `jenkins`)
 - **Smart ordering** of important subdomains based on certificate dates:
   1. `EXPIRED`: certificate expired (oldest first), often forgotten assets
