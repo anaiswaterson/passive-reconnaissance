@@ -1,0 +1,65 @@
+[!] Use only on domains you are authorized to test.
+
+============================================================
+[WHOIS] nmap.org
+============================================================
+domain_name     : nmap.org, NMAP.ORG
+registrar       : DYNADOT LLC
+creation_date   : 1999-01-18 05:00:00
+expiration_date : 2032-01-18 05:00:00
+updated_date    : 2026-10-15 23:04:58, 2026-10-10 23:04:48
+name_servers    : ns1.linode.com, ns2.linode.com, ns3.linode.com, ns4.linode.com, ns5.linode.com
+status          : clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+emails          : abuse@dynadot.com
+org             : Super Privacy Service LTD c/o Dynadot
+country         : US
+
+============================================================
+[DNS] nmap.org  ->  A, AAAA, MX, NS, TXT, CNAME, SOA
+============================================================
+
+;; A records (TTL 5)
+   50.116.1.184
+
+;; AAAA records (TTL 5)
+   2600:3c01:e000:3e6::6d4e:7061
+
+;; MX records (TTL 5)
+   10 ASPMX2.GOOGLEMAIL.COM.
+   10 ASPMX3.GOOGLEMAIL.COM.
+   1 ASPMX.L.GOOGLE.COM.
+   5 ALT1.ASPMX.L.GOOGLE.COM.
+   5 ALT2.ASPMX.L.GOOGLE.COM.
+
+;; NS records (TTL 5)
+   ns4.linode.com.
+   ns5.linode.com.
+   ns3.linode.com.
+   ns2.linode.com.
+   ns1.linode.com.
+
+;; TXT records (TTL 5)
+   "google-site-verification=SrtYpJGxZzMTcczZG44XtLVK-sEPit9bputDjWc0lF4"
+   "v=spf1 a mx ptr ip4:50.116.1.184 ip6:2600:3c01::f03c:91ff:fe98:ff4e ip6:2600:3c01:e000:3e6::6d4e:7061 include:_spf.google.com ~all"
+
+;; CNAME: no records
+
+;; SOA records (TTL 5)
+   ns1.linode.com. hostmaster.nmap.com. 2021000018 14400 14400 1209600 3600
+[!] Wordlist not found: words.txt. Using default keywords.
+
+============================================================
+[SUBDOMAINS] nmap.org  (source: crt.sh)
+============================================================
+
+Total found: 5 | Important: 0
+
+--- IMPORTANT SUBDOMAINS ---
+None matched the wordlist.
+
+--- ALL SUBDOMAINS ---
+   issues.nmap.org
+   nmap.org
+   svn.nmap.org
+   www.nmap.org
+   www.svn.nmap.org
