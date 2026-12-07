@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Ignore scan reports on real targets, keep only the files below
+*.txt
+!requirements.txt
+!words.txt
+!sample-report.txt
