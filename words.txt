@@ -1,0 +1,53 @@
+# access
+vpn
+remote
+rdp
+ssh
+
+# dev / test
+dev
+test
+staging
+uat
+qa
+sandbox
+demo
+preprod
+
+# admin
+admin
+panel
+cpanel
+manage
+console
+dashboard
+
+# devops
+jenkins
+git
+gitlab
+svn
+ci
+build
+grafana
+kibana
+
+# data
+db
+sql
+mysql
+backup
+bak
+old
+
+# auth
+sso
+auth
+login
+secure
+vault
+
+# internal
+internal
+intranet
+corp
